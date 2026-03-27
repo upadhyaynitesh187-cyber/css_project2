@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+body {
+    background-color: black;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(5, 5, 95);
+}
+h1 {
+    color: rgb(44, 120, 233);
+    text-decoration: solid;
+}
+p  {
+    color:#ffffff;
+}
+h2 {
+    color: rgb(44, 120, 233);
+    text-decoration: solid;
+}
+
+.pages {
+    text-align: center;
+    background-color: rgb(44, 44, 177);
+    padding: 10px;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    padding:10px;
+    
+}
+
+#solar-system {
+    border-radius: 5%;
+    width: 80%;
+    background-color: rgb(5, 5, 95);
+    text-align: center;
+    margin: 50px;
+    padding: 20px;
+}
+
+img {
+    align-items: center;
+    margin:20px;
+    border-radius: 5%;
+
+}
+
+#Galaxy {
+    border-radius: 5%;
+    width: 80%;
+    background-color: rgb(5, 5, 95);
+    text-align: center;
+    margin: 50px;
+    padding: 20px;
+}
+
+#Black-Hole {
+    border-radius: 5%;
+    width: 80%;
+    background-color: rgb(5, 5, 95);
+    text-align: center;
+    margin: 50px;
+    padding: 20px;
+}
+
+#Nebula {
+    border-radius: 5%;
+    width: 80%;
+    background-color: rgb(5, 5, 95);
+    text-align: center;
+    margin: 50px;
+    padding: 20px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(5, 5, 95);
+    color: #ffffff;
+}
